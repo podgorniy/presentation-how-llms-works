@@ -25,26 +25,6 @@ Large Language Models
 
 ---
 
-### Программирование
-
-```python
-import turtle
-t = turtle.Turtle()
-for _ in range(3):
-    t.forward(100)
-    t.left(120)
-turtle.done()
-
-```
-
----
-
-### Программирование
-
-<img src="programming.gif" height="560">
-
----
-
 ### Пределы программирования
 
 - Распознавание объектов на изображении
