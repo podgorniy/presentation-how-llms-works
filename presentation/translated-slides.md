@@ -130,7 +130,7 @@ The probability of a token is determined by:
 
 ---
 
-## Applying This Knowledge
+## Applying New Knowledge
 
 - Why it can't count the "r"s in "strawberry"
 - Why it might suggest walking 50m to a car wash to wash your car
