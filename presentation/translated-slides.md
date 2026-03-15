@@ -122,14 +122,6 @@ Neural Networks
 
 ---
 
-### The Output of an LLM
-
-<img src="tokenized-prompt.png"/>
-
-`dolphin`
-
----
-
 ## Architecture Visualization
 
 https://bbycroft.net/llm
