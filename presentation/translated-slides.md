@@ -34,6 +34,14 @@ Large Language Models
 
 ---
 
+### Inspiring nature
+
+Neuron with about 600 incoming connections
+
+<img height="500" src="neuron.jpeg" />
+
+---
+
 ### Deep Learning
 
 Neural Networks
@@ -67,10 +75,12 @@ Neural Networks
 ### Tokens
 
 - A limited "vocabulary"
-- Usually smaller than a full word (sub-words)
+- May be smaller than a full word (especially in non-english languages)
 - Represented as binary data
+- May represent text, image, sound (multimodal LLMs)
 
 <img src="tokens.png">
+<img src="tokens2.png">
 
 ---
 
@@ -100,6 +110,12 @@ Neural Networks
 
 ---
 
+### LLM training simplified
+
+<img src="training.gif" />
+
+---
+
 ### How an LLM Operates
 
 <img src="transformer-prediction.gif">
@@ -122,11 +138,7 @@ https://bbycroft.net/llm
 
 ### Key Takeaway
 
-An LLM is a program designed to calculate token probabilities.
-
-The probability of a token is determined by:
-- The preceding sequence of tokens
-- Training data and methodology
+An LLM is a program that predicts the next token probability based on the preceding sequence of tokens, using correlations learned from the training data
 
 ---
 
@@ -136,3 +148,4 @@ The probability of a token is determined by:
 - Why it might suggest walking 50m to a car wash to wash your car
 - Hallucinations are a fundamental part of the process
 - "Reasoning models" generate intermediate "thought" tokens
+- Context and system prompts are the kings
